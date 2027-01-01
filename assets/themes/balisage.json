@@ -1,0 +1,327 @@
+{
+  "titre": "Le balisage",
+  "resume": "Reconnaître les balises et savoir de quel côté passer.",
+  "lecon": [
+    {
+      "titre": "À quoi sert le balisage ?",
+      "texte": "Les balises indiquent la route sûre et les dangers. On les reconnaît le jour à leur couleur, leur forme et leur voyant, c'est-à-dire l'objet fixé au sommet. La nuit, on les reconnaît à leur feu.\n\nLa France métropolitaine est en région A. En région B, par exemple en Amérique, les couleurs des marques latérales sont inversées.",
+      "balises": []
+    },
+    {
+      "titre": "Les marques latérales",
+      "texte": "Elles bordent un chenal. Le sens conventionnel est celui du bateau qui rentre au port.\n\nEn entrant, on laisse la marque rouge cylindrique à bâbord (gauche) et la marque verte conique à tribord (droite). En sortant du port, c'est l'inverse.\n\nLa nuit, leur feu est de la même couleur que la marque.",
+      "balises": [
+        "babord",
+        "tribord"
+      ],
+      "astuce": "Bâbord est rouge et plat comme une boîte. Tribord est vert et pointu comme un sapin."
+    },
+    {
+      "titre": "Les cardinales nord et sud",
+      "texte": "Une cardinale porte le nom du côté où l'eau est sûre. On passe donc au nord d'une cardinale nord et au sud d'une cardinale sud.\n\nElles sont jaunes et noires, avec deux cônes noirs. Au nord, les deux pointes sont vers le haut. Au sud, elles sont vers le bas.\n\nLa nuit, leur feu blanc scintille : en continu au nord, par 6 scintillements suivis d'un éclat long au sud.",
+      "balises": [
+        "nord",
+        "sud"
+      ],
+      "astuce": "Les pointes montrent où se trouve le noir : en haut au nord, en bas au sud."
+    },
+    {
+      "titre": "Les cardinales est et ouest",
+      "texte": "On passe à l'est d'une cardinale est et à l'ouest d'une cardinale ouest.\n\nÀ l'est, les cônes se touchent par la base. À l'ouest, ils se touchent par la pointe.\n\nLa nuit, l'est donne 3 scintillements groupés et l'ouest 9.",
+      "balises": [
+        "est",
+        "ouest"
+      ],
+      "astuce": "Pour les feux, pensez à une montre : 3 h à l'est, 6 h au sud, 9 h à l'ouest."
+    },
+    {
+      "titre": "Danger isolé et eaux saines",
+      "texte": "La marque de danger isolé est posée sur un danger entouré d'eau saine. Elle est noire avec des bandes rouges horizontales et porte deux boules noires. Son feu blanc donne 2 éclats groupés.\n\nLa marque d'eaux saines indique que l'eau est sûre tout autour. Elle a des bandes verticales rouges et blanches et porte une boule rouge.",
+      "balises": [
+        "danger_isole",
+        "eaux_saines"
+      ],
+      "astuce": "Deux boules, deux éclats : danger isolé."
+    },
+    {
+      "titre": "Les marques spéciales et la plage",
+      "texte": "Une marque spéciale est toute jaune, avec un voyant en croix et un feu jaune. Elle signale une zone particulière.\n\nPrès des plages, les bouées sont jaunes aussi. Dans un chenal traversier, la bouée cylindrique marque le côté bâbord et la conique le côté tribord. Les bouées sphériques délimitent les zones.\n\nÀ moins de 300 m du rivage et dans les chenaux, la vitesse est limitée à 5 nœuds.",
+      "balises": [
+        "speciale",
+        "plage_babord",
+        "plage_tribord",
+        "plage_limite"
+      ],
+      "astuce": "À la plage, la couleur ne change pas : c'est la forme qui donne le côté."
+    }
+  ],
+  "questions": [
+    {
+      "id": "bal-01",
+      "enonce": "Vous rentrez au port en région A. De quel côté laissez-vous cette marque ?",
+      "balise": "babord",
+      "choix": [
+        "D'un côté ou de l'autre",
+        "À tribord",
+        "À bâbord"
+      ],
+      "bonneReponse": 2,
+      "explication": "Rouge et cylindrique : c'est une latérale bâbord. En entrant, on la laisse à gauche.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-02",
+      "enonce": "Vous rentrez au port en région A. De quel côté laissez-vous cette marque ?",
+      "balise": "tribord",
+      "choix": [
+        "Il ne faut pas s'en approcher",
+        "À bâbord",
+        "À tribord"
+      ],
+      "bonneReponse": 2,
+      "explication": "Verte et conique : c'est une latérale tribord. En entrant, on la laisse à droite.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-03",
+      "enonce": "Vous sortez du port en région A. De quel côté laissez-vous cette marque ?",
+      "balise": "babord",
+      "choix": [
+        "D'un côté ou de l'autre",
+        "À tribord",
+        "À bâbord"
+      ],
+      "bonneReponse": 1,
+      "explication": "Le sens conventionnel est celui de l'entrée au port. En sortant, la marque rouge se retrouve à votre droite.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-04",
+      "enonce": "Quelle est la couleur du feu d'une marque latérale tribord en région A ?",
+      "choix": [
+        "Rouge",
+        "Blanc",
+        "Jaune",
+        "Vert"
+      ],
+      "bonneReponse": 3,
+      "explication": "Le feu d'une latérale a la couleur de la marque : vert à tribord, rouge à bâbord.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-05",
+      "enonce": "Quelle est cette marque ?",
+      "balise": "nord",
+      "choix": [
+        "Cardinale nord",
+        "Cardinale sud",
+        "Cardinale est",
+        "Cardinale ouest"
+      ],
+      "bonneReponse": 0,
+      "explication": "Deux pointes vers le haut et noir au-dessus du jaune : cardinale nord.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-06",
+      "enonce": "Où devez-vous passer par rapport à cette marque ?",
+      "balise": "sud",
+      "choix": [
+        "À l'est",
+        "Au nord",
+        "À l'ouest",
+        "Au sud"
+      ],
+      "bonneReponse": 3,
+      "explication": "Deux pointes vers le bas : cardinale sud. L'eau est sûre au sud de la marque.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-07",
+      "enonce": "Quelle est cette marque ?",
+      "balise": "est",
+      "choix": [
+        "Cardinale ouest",
+        "Danger isolé",
+        "Cardinale est",
+        "Cardinale nord"
+      ],
+      "bonneReponse": 2,
+      "explication": "Les cônes se touchent par la base et la marque est noire, jaune, noire : cardinale est.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-08",
+      "enonce": "Où devez-vous passer par rapport à cette marque ?",
+      "balise": "ouest",
+      "choix": [
+        "À l'est",
+        "Au sud",
+        "À l'ouest",
+        "Au nord"
+      ],
+      "bonneReponse": 2,
+      "explication": "Les cônes se touchent par la pointe : cardinale ouest. On passe à l'ouest.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-09",
+      "enonce": "Vous voyez une cardinale est. Où se trouve le danger ?",
+      "choix": [
+        "À l'ouest de la marque",
+        "À l'est de la marque",
+        "Tout autour de la marque"
+      ],
+      "bonneReponse": 0,
+      "explication": "L'eau est sûre à l'est. Le danger se trouve donc du côté opposé, à l'ouest.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-10",
+      "enonce": "La nuit, vous comptez 3 scintillements blancs groupés, répétés. Quelle marque voyez-vous ?",
+      "choix": [
+        "Cardinale sud",
+        "Danger isolé",
+        "Cardinale est",
+        "Cardinale ouest"
+      ],
+      "bonneReponse": 2,
+      "explication": "Comme sur une montre : 3 scintillements à l'est, 6 au sud, 9 à l'ouest.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-11",
+      "enonce": "La nuit, vous comptez 9 scintillements blancs groupés. Quelle marque voyez-vous ?",
+      "choix": [
+        "Cardinale ouest",
+        "Eaux saines",
+        "Cardinale nord",
+        "Cardinale est"
+      ],
+      "bonneReponse": 0,
+      "explication": "9 scintillements correspondent à l'ouest, comme 9 h sur une montre.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-12",
+      "enonce": "Quel feu signale une cardinale sud ?",
+      "choix": [
+        "Un scintillement continu",
+        "3 scintillements groupés",
+        "9 scintillements groupés",
+        "6 scintillements suivis d'un éclat long"
+      ],
+      "bonneReponse": 3,
+      "explication": "Le sud donne 6 scintillements puis un éclat long, qui évite de le confondre avec un autre quartier.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-13",
+      "enonce": "Que signale cette marque ?",
+      "balise": "danger_isole",
+      "choix": [
+        "Le milieu d'un chenal",
+        "Un danger isolé entouré d'eau saine",
+        "Une zone de baignade",
+        "Une épave à contourner par le nord"
+      ],
+      "bonneReponse": 1,
+      "explication": "Noire à bandes rouges avec deux boules noires : danger isolé. La marque est posée sur le danger.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-14",
+      "enonce": "Quel est le feu d'une marque de danger isolé ?",
+      "choix": [
+        "Jaune, à 1 éclat",
+        "Blanc, scintillant en continu",
+        "Blanc, à 2 éclats groupés",
+        "Rouge, à 2 éclats groupés"
+      ],
+      "bonneReponse": 2,
+      "explication": "Deux boules noires, deux éclats blancs.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-15",
+      "enonce": "Que signale cette marque ?",
+      "balise": "eaux_saines",
+      "choix": [
+        "Le côté bâbord d'un chenal",
+        "Un danger isolé",
+        "De l'eau sûre tout autour",
+        "Une interdiction de passer"
+      ],
+      "bonneReponse": 2,
+      "explication": "Bandes verticales rouges et blanches et boule rouge : l'eau est sûre tout autour.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-16",
+      "enonce": "Quelle est cette marque ?",
+      "balise": "speciale",
+      "choix": [
+        "Une marque d'eaux saines",
+        "Une latérale tribord",
+        "Une cardinale",
+        "Une marque spéciale"
+      ],
+      "bonneReponse": 3,
+      "explication": "Toute jaune avec un voyant en croix : c'est une marque spéciale.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    },
+    {
+      "id": "bal-17",
+      "enonce": "Vous rentrez vers la plage par le chenal traversier. De quel côté laissez-vous cette bouée ?",
+      "balise": "plage_tribord",
+      "choix": [
+        "À bâbord",
+        "À tribord",
+        "D'un côté ou de l'autre"
+      ],
+      "bonneReponse": 1,
+      "explication": "Dans un chenal de plage, tout est jaune. La forme conique marque le côté tribord.",
+      "source": "Shom, Signalisation maritime, § 1.4.3"
+    },
+    {
+      "id": "bal-18",
+      "enonce": "Que marque cette bouée jaune près d'une plage ?",
+      "balise": "plage_limite",
+      "choix": [
+        "La limite d'une zone",
+        "Un danger isolé",
+        "L'entrée d'un port",
+        "Le côté tribord d'un chenal"
+      ],
+      "bonneReponse": 0,
+      "explication": "Les bouées sphériques jaunes délimitent les zones réglementées.",
+      "source": "Shom, Signalisation maritime, § 1.4.3"
+    },
+    {
+      "id": "bal-19",
+      "enonce": "Quelle est la vitesse maximale à moins de 300 m du rivage ?",
+      "choix": [
+        "10 nœuds",
+        "5 nœuds",
+        "3 nœuds",
+        "Aucune limite"
+      ],
+      "bonneReponse": 1,
+      "explication": "La vitesse est limitée à 5 nœuds, soit environ 9 km/h, dans la bande des 300 m et dans les chenaux.",
+      "source": "Shom, Signalisation maritime, § 1.4.3"
+    },
+    {
+      "id": "bal-20",
+      "enonce": "Vous naviguez en région B. Que change-t-elle ?",
+      "choix": [
+        "Les couleurs des marques latérales sont inversées",
+        "Les marques spéciales sont bleues",
+        "Rien du tout",
+        "Les cardinales sont rouges et vertes"
+      ],
+      "bonneReponse": 0,
+      "explication": "En région B, on laisse le vert à bâbord et le rouge à tribord en rentrant au port. Les autres marques ne changent pas.",
+      "source": "Shom, Signalisation maritime, § 1.2 (région A)"
+    }
+  ]
+}
